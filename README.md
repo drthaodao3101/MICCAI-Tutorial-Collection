@@ -120,7 +120,6 @@ Here you can find:
 ---
 
 ### 🗓️ MICCAI 2023
-### 🗓️ MICCAI 2023
 - **Title:** *Do you want to work in the medical device industry? Understanding regulatory and software engineering requirements and processes*  
   **Link:** [Link](https://www.kitware.com/miccai-2023/)  
   **Summary:** Provides insights into regulatory and software engineering requirements, preparing researchers for careers in the medical device industry. 
